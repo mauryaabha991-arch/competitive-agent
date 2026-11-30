@@ -24,6 +24,7 @@ Rules:
 - Start with web_search steps to find information, then use fetch_page to read the most useful pages.
 - Do NOT include a step for writing the final report. The agent does that automatically afterwards.
 - Never guess the year. Use today's date if a year is needed, or leave years out of queries.
+
 - Search queries must be short and specific.
 Return ONLY JSON in this shape:
 {{"goal_summary": "...", "steps": [{{"id": 1, "action": "web_search", "input": "...", "purpose": "..."}}]}}"""
