@@ -3,3 +3,4 @@ beautifulsoup4
 ddgs
 python-dotenv
 pytest
+google-genai
