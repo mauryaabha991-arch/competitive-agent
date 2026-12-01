@@ -67,3 +67,7 @@ Environment: Windows 11, Python 3.14.7, VS Code, venv, Git.
 - Total time so far: ~6 hrs.
 - Assumptions: web search and page fetching are live; failures in run 2 are injected deliberately with --inject-failure; no mock data.
 - Limitations: lite models are less capable than full models; search engines rate-limit, so results vary between runs; JavaScript-only pages cannot be read; competitors without data in the sources are not analysed.
+
+### Final verification
+- pytest: 20 passed (Python 3.14.7, pytest 9.2.0).
+- Deliverables created: architecture diagram (docs/architecture.png), README, one-page write-up (docs/writeup.md), combined sample runs (docs/sample_runs.txt).
