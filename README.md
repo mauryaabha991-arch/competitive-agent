@@ -24,7 +24,7 @@ See `docs/architecture.png` for the architecture and control-flow diagram.
 
 ```bash
 # 1. Get the code
-git clone <your-repo-url>
+git clone https://github.com/mauryaabha991-arch/competitive-agent
 cd competitive-agent
 
 # 2. Create and activate a virtual environment
