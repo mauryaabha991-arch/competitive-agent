@@ -1,0 +1,203 @@
+{
+  "title": "Figma Competitive Landscape Brief (2026)",
+  "executive_summary": "Figma remains the industry standard for product design in 2026, commanding a 40% market share and over 13 million monthly active users. Despite its market dominance, the platform faces challenges from rising seat costs introduced in 2025 and performance degradation in large files. Competitors are increasingly targeting Figma's user base by offering self-hosted solutions, native performance, or alternatives to subscription-based pricing models.",
+  "company_overview": "Figma is a browser-based design platform recognized for real-time multiplayer collaboration, robust design system management, and its specialized Dev Mode for developer handoff. It currently operates under a tiered subscription model that includes Professional, Organization, and Enterprise plans.",
+  "competitors": [
+    {
+      "name": "Sketch",
+      "positioning": "A native macOS design tool marketed as a reliable alternative for Mac-only studios.",
+      "strengths": [
+        "Native macOS performance",
+        "Offline editing capabilities"
+      ],
+      "weaknesses": [
+        "Lack of cross-platform browser accessibility"
+      ],
+      "pricing": "$99/year"
+    },
+    {
+      "name": "Penpot",
+      "positioning": "An open-source design tool built for teams requiring self-hosting and data residency.",
+      "strengths": [
+        "Open-source",
+        "Self-hosting support"
+      ],
+      "weaknesses": [
+        "Not found in gathered data"
+      ],
+      "pricing": "Not found in gathered data"
+    },
+    {
+      "name": "Affinity Designer",
+      "positioning": "Professional design software targeted at teams that reject subscription-based pricing models.",
+      "strengths": [
+        "Non-subscription pricing"
+      ],
+      "weaknesses": [
+        "Not found in gathered data"
+      ],
+      "pricing": "Not found in gathered data"
+    },
+    {
+      "name": "Lunacy",
+      "positioning": "A free design tool alternative specifically tailored for individual designers.",
+      "strengths": [
+        "Free tool"
+      ],
+      "weaknesses": [
+        "Not found in gathered data"
+      ],
+      "pricing": "Free"
+    },
+    {
+      "name": "UXMagic",
+      "positioning": "An AI-driven design platform focused on automated screen flow generation.",
+      "strengths": [
+        "Automated screen flow generation",
+        "Direct export to Figma or React"
+      ],
+      "weaknesses": [
+        "Not found in gathered data"
+      ],
+      "pricing": "Not found in gathered data"
+    }
+  ],
+  "key_insights": [
+    "Figma's 2025 seat restructuring (Collab, Dev, Full) and rising costs are primary drivers for customers seeking alternatives.",
+    "Users report that Figma's native AI features, such as 'Figma Make', are not yet ready for production-level workflows.",
+    "Large-scale files often trigger performance lag and system crashes in Figma’s browser-based environment.",
+    "Adobe XD is officially in maintenance mode and is considered unsuitable for new project adoption."
+  ],
+  "gaps_and_uncertainties": [
+    "Specific subscription costs for Penpot, Affinity Designer, and UXMagic were not found in the gathered data.",
+    "Quantitative comparative performance benchmarks between Figma and its competitors were not found.",
+    "Exact market share data for competitors was not found."
+  ],
+  "goal": "Produce a competitive-landscape brief for Figma",
+  "generated_at": "2026-12-01T10:15:25",
+  "sources": [
+    {
+      "title": "11 Best Figma Alternatives (2026): Free, Open Source & AI",
+      "url": "https://www.aidesigner.ai/blog/figma-alternatives"
+    },
+    {
+      "title": "Figma vs Sketch vs Adobe XD 2026 — Design Tool Comparison — ToolVaults",
+      "url": "https://toolvaults.net/guides/figma-vs-sketch-vs-adobe-xd/"
+    },
+    {
+      "title": "Figma Alternatives 2026: 11 Free, Open-Source & AI Tools",
+      "url": "https://uxmagic.ai/blog/figma-alternatives"
+    },
+    {
+      "title": "Best Figma Alternatives for Design and Creative Teams in 2026",
+      "url": "https://air.inc/resources/best-figma-alternatives"
+    }
+  ],
+  "execution_trace": [
+    {
+      "step": 1,
+      "action": "web_search",
+      "input": "top UI/UX design software competitors to Figma 2026",
+      "status": "ok",
+      "note": "6 results"
+    },
+    {
+      "step": 2,
+      "action": "web_search",
+      "input": "Figma vs Adobe XD vs Sketch vs Penpot vs Framer comparison",
+      "status": "failed",
+      "note": "DDGSException: No results found. -> retry"
+    },
+    {
+      "step": 2,
+      "action": "web_search",
+      "input": "Figma vs XD vs Sketch comparison",
+      "status": "recovered",
+      "note": "6 results (succeeded on attempt 2)"
+    },
+    {
+      "step": 3,
+      "action": "fetch_page",
+      "input": "https://cpoclub.com/tools/best-figma-competitors/",
+      "status": "failed",
+      "note": "HTTP 403 when fetching https://cpoclub.com/tools/best-figma-competitors/ -> retry"
+    },
+    {
+      "step": 3,
+      "action": "fetch_page",
+      "input": "https://www.aidesigner.ai/blog/figma-alternatives",
+      "status": "recovered",
+      "note": "6 facts, relevance high (succeeded on attempt 2)"
+    },
+    {
+      "step": 4,
+      "action": "web_search",
+      "input": "Figma market positioning and business model vs competitors",
+      "status": "failed",
+      "note": "DDGSException: No results found. -> retry"
+    },
+    {
+      "step": 4,
+      "action": "web_search",
+      "input": "Figma vs Adobe XD Sketch",
+      "status": "failed",
+      "note": "DDGSException: No results found. -> retry"
+    },
+    {
+      "step": 4,
+      "action": "web_search",
+      "input": "Figma vs Adobe XD vs Sketch",
+      "status": "skipped",
+      "note": "DDGSException: No results found."
+    },
+    {
+      "step": 5,
+      "action": "fetch_page",
+      "input": "https://creativesware.com/design-software/figma-vs-sketch-vs-adobe-xd-2026",
+      "status": "failed",
+      "note": "HTTP 403 when fetching https://creativesware.com/design-software/figma-vs-sketch-vs-adobe-xd-2026 -> retry"
+    },
+    {
+      "step": 5,
+      "action": "fetch_page",
+      "input": "https://toolvaults.net/guides/figma-vs-sketch-vs-adobe-xd/",
+      "status": "recovered",
+      "note": "6 facts, relevance high (succeeded on attempt 2)"
+    },
+    {
+      "step": 6,
+      "action": "web_search",
+      "input": "top AI-native UI design software 2026 alternatives to Figma",
+      "status": "failed",
+      "note": "DDGSException: No results found. -> retry"
+    },
+    {
+      "step": 6,
+      "action": "web_search",
+      "input": "AI-powered interface design tools 2026 competitors to Figma",
+      "status": "recovered",
+      "note": "6 results (succeeded on attempt 2)"
+    },
+    {
+      "step": 7,
+      "action": "fetch_page",
+      "input": "https://uxmagic.ai/blog/figma-alternatives",
+      "status": "ok",
+      "note": "6 facts, relevance high"
+    },
+    {
+      "step": 8,
+      "action": "web_search",
+      "input": "designer sentiment Figma pricing model changes 2025 2026",
+      "status": "ok",
+      "note": "6 results"
+    },
+    {
+      "step": 9,
+      "action": "fetch_page",
+      "input": "https://air.inc/resources/best-figma-alternatives",
+      "status": "ok",
+      "note": "6 facts, relevance high"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "title": "Competitive Landscape Brief: Mercury (2026)",
+  "executive_summary": "Mercury operates as a leading software-led financial institution for early-stage to mid-market startups, serving over 450,000 customers as of October 2026. While the company currently functions as a fintech, it received conditional OCC approval for a national bank charter in April 2026. It differentiates itself through best-in-class UX and a sweep network providing up to $5M in FDIC coverage.",
+  "company_overview": "Mercury provides a suite of banking and treasury services, including checking, savings, and an integrated payroll feature launched in October 2026. As of November 2025, the company reported $650M in annualized revenue and three years of GAAP profitability.",
+  "competitors": [
+    {
+      "name": "Brex",
+      "positioning": "Spend management and banking platform.",
+      "strengths": [
+        "Stronger cashback and rewards program for heavy spenders compared to Mercury"
+      ],
+      "weaknesses": [
+        "Acquired by Capital One in April 2026, which may impact independence"
+      ],
+      "pricing": "not found in gathered data"
+    },
+    {
+      "name": "Ramp",
+      "positioning": "Large-scale provider of spend management and corporate finance software.",
+      "strengths": [
+        "Leading market position with $2B in annualized revenue and $60B valuation as of November 2026"
+      ],
+      "weaknesses": [
+        "Not primarily a banking platform"
+      ],
+      "pricing": "not found in gathered data"
+    },
+    {
+      "name": "Relay",
+      "positioning": "Banking platform for small businesses.",
+      "weaknesses": [
+        "Targeted at bookkeeper-driven service businesses rather than venture-backed startups; lacks the startup-specific ecosystem of Mercury"
+      ],
+      "strengths": [
+        "not found in gathered data"
+      ],
+      "pricing": "not found in gathered data"
+    }
+  ],
+  "key_insights": [
+    "Mercury holds a significant market share, with 1 in 3 U.S. startups using its platform as of November 2025.",
+    "The transition to a national bank charter is being led by Chief Banking Officer Jon Auxier, a former SoFi and Goldman Sachs executive.",
+    "Mercury's fee structure is aggressive, offering no-fee USD wires and ACH transfers.",
+    "As of November 2026, Mercury Treasury offers up to 4.31% net yield on deposits exceeding $20M."
+  ],
+  "gaps_and_uncertainties": [
+    "Specific subscription costs for Mercury's paid Treasury tiers were not disclosed.",
+    "Detailed pricing structures for primary competitors Ramp, Brex, and Relay are not found in gathered data.",
+    "The timeline for the finalization of Mercury's national bank charter remains unconfirmed."
+  ],
+  "goal": "Produce a competitive-landscape brief for Mercury",
+  "generated_at": "2026-12-01T10:24:10",
+  "sources": [
+    {
+      "title": "Mercury $5M FDIC vs Brex, Meow, Rho: Startup Banks (2026)",
+      "url": "https://valueaddvc.com/blog/mercury-vs-brex-vs-arc-vs-relay-the-best-startup-bank-account-in-2026"
+    },
+    {
+      "title": "Best SMB Finance Stack 2026 | Ramp, Brex, Mercury, Pilot, Bench",
+      "url": "https://bestfinancesites.com/smb-finance-stack"
+    },
+    {
+      "title": "Mercury Competitors and Alternatives: 6 Rivals for Startups (2026) | BankingNewsAI",
+      "url": "https://www.bankingnewsai.com/fintech/mercury/competitors"
+    },
+    {
+      "title": "Mercury applies for OCC national bank charter to become the bank for builders",
+      "url": "https://mercury.com/blog/occ-national-bank-charter-application"
+    }
+  ],
+  "execution_trace": [
+    {
+      "step": 1,
+      "action": "web_search",
+      "input": "Mercury banking competitors for startups",
+      "status": "ok",
+      "note": "6 results"
+    },
+    {
+      "step": 2,
+      "action": "web_search",
+      "input": "Mercury vs Brex vs Ramp vs Relay vs Rho comparison",
+      "status": "ok",
+      "note": "6 results"
+    },
+    {
+      "step": 3,
+      "action": "fetch_page",
+      "input": "https://www.rho.co/blog/mercury-vs-brex-vs-rho-startup-banking-comparison",
+      "status": "failed",
+      "note": "HTTP 429 when fetching https://www.rho.co/blog/mercury-vs-brex-vs-rho-startup-banking-comparison -> retry"
+    },
+    {
+      "step": 3,
+      "action": "fetch_page",
+      "input": "https://valueaddvc.com/blog/mercury-vs-brex-vs-arc-vs-relay-the-best-startup-bank-account-in-2026",
+      "status": "recovered",
+      "note": "6 facts, relevance high (succeeded on attempt 2)"
+    },
+    {
+      "step": 4,
+      "action": "web_search",
+      "input": "Mercury market positioning and unique value proposition 2026",
+      "status": "ok",
+      "note": "6 results"
+    },
+    {
+      "step": 5,
+      "action": "fetch_page",
+      "input": "https://bestfinancesites.com/smb-finance-stack",
+      "status": "ok",
+      "note": "6 facts, relevance high"
+    },
+    {
+      "step": 6,
+      "action": "web_search",
+      "input": "Mercury bank national charter strategic impact implications 2026",
+      "status": "ok",
+      "note": "6 results"
+    },
+    {
+      "step": 7,
+      "action": "fetch_page",
+      "input": "https://www.bankingnewsai.com/fintech/mercury/competitors",
+      "status": "ok",
+      "note": "6 facts, relevance high"
+    },
+    {
+      "step": 8,
+      "action": "web_search",
+      "input": "Mercury payroll features vs Brex vs Ramp integrated payroll 2026",
+      "status": "failed",
+      "note": "DDGSException: No results found. -> retry"
+    },
+    {
+      "step": 8,
+      "action": "web_search",
+      "input": "Mercury vs Brex vs Ramp payroll",
+      "status": "failed",
+      "note": "DDGSException: No results found. -> retry"
+    },
+    {
+      "step": 8,
+      "action": "web_search",
+      "input": "Mercury vs Brex vs Ramp",
+      "status": "recovered",
+      "note": "6 results (succeeded on attempt 3)"
+    },
+    {
+      "step": 9,
+      "action": "fetch_page",
+      "input": "https://www.rho.co/blog/compare-business-bank-accounts",
+      "status": "failed",
+      "note": "HTTP 429 when fetching https://www.rho.co/blog/compare-business-bank-accounts -> retry"
+    },
+    {
+      "step": 9,
+      "action": "fetch_page",
+      "input": "https://mercury.com/blog/occ-national-bank-charter-application",
+      "status": "recovered",
+      "note": "6 facts, relevance high (succeeded on attempt 2)"
+    }
+  ]
+}

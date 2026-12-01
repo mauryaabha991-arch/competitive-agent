@@ -1,0 +1,186 @@
+{
+  "title": "Competitive Landscape Brief: Zoom (2026)",
+  "executive_summary": "As of fiscal year 2026, Zoom remains the global leader in video conferencing with a 55.91% market share. The company has shifted its strategy from a meeting-first platform to an AI-powered collaboration suite, focusing heavily on enterprise growth and contact center services. Despite strong enterprise performance, it faces intense competition from established ecosystem players like Microsoft.",
+  "company_overview": "Zoom is an enterprise collaboration provider offering an integrated portfolio that includes Zoom Workplace, contact center services, and AI-native documentation tools. For fiscal year 2026, the company reported $4.87 billion in total revenue and serves over 4,400 enterprise customers spending more than $100,000 annually.",
+  "competitors": [
+    {
+      "name": "Microsoft Teams",
+      "positioning": "Deeply integrated ecosystem collaboration suite.",
+      "strengths": [
+        "Seamless integration with Microsoft 365 suite",
+        "Leverages Copilot for productivity"
+      ],
+      "weaknesses": [
+        "Not found in gathered data"
+      ],
+      "pricing": "Not found in gathered data"
+    },
+    {
+      "name": "Google Meet",
+      "positioning": "Browser-based video conferencing alternative.",
+      "strengths": [
+        "Captures 6.8% of the global market"
+      ],
+      "weaknesses": [
+        "Substantially smaller presence than Zoom and Teams"
+      ],
+      "pricing": "Not found in gathered data"
+    },
+    {
+      "name": "Cisco Webex",
+      "positioning": "Enterprise-focused meeting platform.",
+      "strengths": [
+        "Reports 650 million monthly meeting participants"
+      ],
+      "weaknesses": [
+        "Captures only 2.7% of the global market"
+      ],
+      "pricing": "Not found in gathered data"
+    }
+  ],
+  "key_insights": [
+    "Zoom generated $2.93 billion in enterprise revenue for fiscal year 2026, which grew at 6.5% year-over-year.",
+    "The number of Zoom enterprise customers contributing over $100,000 in trailing 12-month revenue reached 4,468 by the end of fiscal year 2026.",
+    "Zoom's AI Companion saw significant adoption, with paid users growing 184% year-over-year through April 2026.",
+    "External federation remains a weakness, as it is limited to Zoom-to-Zoom connections or guest invites for chat."
+  ],
+  "gaps_and_uncertainties": [
+    "Specific subscription pricing tiers for competitors",
+    "Quantitative comparison of security features beyond the mention of an FTC consent order",
+    "Detailed market share percentages for competitors other than Google Meet and Cisco Webex"
+  ],
+  "goal": "Produce a competitive-landscape brief for Zoom",
+  "generated_at": "2026-12-01T10:19:30",
+  "sources": [
+    {
+      "title": "Zoom vs Microsoft Teams Statistics 2026: Market Share",
+      "url": "https://xtendedview.com/zoom-vs-microsoft-teams-statistics/"
+    },
+    {
+      "title": "Online Meeting Software Statistics 2026: Market Size, Teams, Zoom, Webex, Google Meet, and Workload Data - ModernMeetingStandard.com",
+      "url": "https://modernmeetingstandard.com/online-meeting-software-statistics/"
+    },
+    {
+      "title": "Zoom Statistics 2026: Revenue, AI Growth & Users",
+      "url": "https://axis-intelligence.com/zoom-statistics/"
+    },
+    {
+      "title": "Microsoft Teams vs. Zoom 2026: Honest Comparison | SyncRivo",
+      "url": "https://syncrivo.ai/en/blog/microsoft-teams-vs-zoom-2026-honest-comparison"
+    }
+  ],
+  "execution_trace": [
+    {
+      "step": 1,
+      "action": "web_search",
+      "input": "major competitors to Zoom video conferencing 2026",
+      "status": "failed",
+      "note": "TimeoutError: [injected failure] web_search timed out -> retry"
+    },
+    {
+      "step": 1,
+      "action": "web_search",
+      "input": "top Zoom video conferencing competitors",
+      "status": "failed",
+      "note": "DDGSException: No results found. -> retry"
+    },
+    {
+      "step": 1,
+      "action": "web_search",
+      "input": "top video conferencing UCaaS companies",
+      "status": "skipped",
+      "note": "DDGSException: No results found."
+    },
+    {
+      "step": 2,
+      "action": "web_search",
+      "input": "Zoom vs Microsoft Teams vs Google Meet vs Webex market share comparison",
+      "status": "ok",
+      "note": "6 results"
+    },
+    {
+      "step": 3,
+      "action": "fetch_page",
+      "input": "https://www.cledara.com/blog/zoom-vs-google-meet-vs-microsoft-teams",
+      "status": "failed",
+      "note": "[injected failure] fetch_page timed out -> retry"
+    },
+    {
+      "step": 3,
+      "action": "fetch_page",
+      "input": "https://xtendedview.com/zoom-vs-microsoft-teams-statistics/",
+      "status": "recovered",
+      "note": "6 facts, relevance high (succeeded on attempt 2)"
+    },
+    {
+      "step": 4,
+      "action": "fetch_page",
+      "input": "https://modernmeetingstandard.com/online-meeting-software-statistics/",
+      "status": "ok",
+      "note": "6 facts, relevance high"
+    },
+    {
+      "step": 5,
+      "action": "web_search",
+      "input": "recent trends in video conferencing market 2026",
+      "status": "failed",
+      "note": "DDGSException: No results found. -> retry"
+    },
+    {
+      "step": 5,
+      "action": "web_search",
+      "input": "enterprise video collaboration software trends",
+      "status": "failed",
+      "note": "DDGSException: No results found. -> retry"
+    },
+    {
+      "step": 5,
+      "action": "web_search",
+      "input": "2026 enterprise collaboration platform trends",
+      "status": "skipped",
+      "note": "DDGSException: No results found."
+    },
+    {
+      "step": 6,
+      "action": "web_search",
+      "input": "Zoom Contact Center and Cloud Telephony market growth analysis 2026",
+      "status": "failed",
+      "note": "DDGSException: No results found. -> retry"
+    },
+    {
+      "step": 6,
+      "action": "web_search",
+      "input": "Zoom revenue breakdown by product segment 2026",
+      "status": "failed",
+      "note": "DDGSException: No results found. -> retry"
+    },
+    {
+      "step": 6,
+      "action": "web_search",
+      "input": "Zoom FY2026 revenue by segment",
+      "status": "recovered",
+      "note": "6 results (succeeded on attempt 3)"
+    },
+    {
+      "step": 7,
+      "action": "fetch_page",
+      "input": "https://axis-intelligence.com/zoom-statistics/",
+      "status": "ok",
+      "note": "6 facts, relevance high"
+    },
+    {
+      "step": 8,
+      "action": "web_search",
+      "input": "Zoom vs Microsoft Teams competitive churn and retention analysis 2026",
+      "status": "ok",
+      "note": "6 results"
+    },
+    {
+      "step": 9,
+      "action": "fetch_page",
+      "input": "https://syncrivo.ai/en/blog/microsoft-teams-vs-zoom-2026-honest-comparison",
+      "status": "ok",
+      "note": "6 facts, relevance high"
+    }
+  ]
+}
