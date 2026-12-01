@@ -38,7 +38,7 @@ def fetch_page(url, max_chars=MAX_CHARS, timeout=15):
     if "html" not in content_type and "text" not in content_type:
         return fail(f"Unsupported content type {content_type!r} (expected a web page)")
 
-    soup = BeautifulSoup(r.text, "html.parser")
+    soup = BeautifulSoup(r.content, "html.parser")
     for tag in soup(["script", "style", "nav", "footer", "header", "aside", "form", "noscript"]):
         tag.decompose()
 

@@ -27,7 +27,7 @@ def web_search(query, max_results=6):
         if not url:
             continue
         results.append({
-            "title": (item.get("title") or "").strip(),
+            "title": (item.get("title") or "").strip()[:120],
             "url": url,
             "snippet": (item.get("body") or "").strip(),
         })
